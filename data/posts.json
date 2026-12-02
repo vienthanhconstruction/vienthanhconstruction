@@ -1,3 +1,124 @@
 {
- "posts": []
+ "posts": [
+  {
+   "slug": "thiet-ke-noi-that-nha-pho-hien-dai-7-giai-phap",
+   "title": "Thiết kế nội thất nhà phố hiện đại: 7 giải pháp đẹp và tiện nghi",
+   "seoTitle": "Thiết kế nội thất nhà phố hiện đại: 7 giải pháp đẹp, tiện nghi",
+   "description": "Thiết kế nội thất nhà phố hiện đại với 7 giải pháp về công năng, ánh sáng, màu sắc và vật liệu. Tham khảo không gian nội thất cùng Viên Thành.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà phố hiện đại",
+   "cover": "img/blog/thiet-ke-noi-that-nha-pho-hien-dai-7-giai-phap-1.jpg",
+   "date": "2026-11-14",
+   "updated": "2026-11-14",
+   "readMin": 13
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-pho-tan-co-dien-7-luu-y",
+   "title": "Thiết kế nội thất nhà phố tân cổ điển: 7 lưu ý để không gian sang trọng và tiện nghi",
+   "seoTitle": "Thiết kế nội thất nhà phố tân cổ điển: 7 lưu ý sang trọng",
+   "description": "Thiết kế nội thất nhà phố tân cổ điển với 7 lưu ý về tỷ lệ, phòng khách, phòng ăn, phòng ngủ và vật liệu để không gian sang trọng, tiện nghi.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà phố tân cổ điển",
+   "cover": "img/blog/thiet-ke-noi-that-nha-pho-tan-co-dien-7-luu-y-1.jpg",
+   "date": "2026-11-14",
+   "updated": "2026-11-14",
+   "readMin": 13
+  },
+  {
+   "slug": "thiet-ke-noi-that-biet-thu-hien-dai",
+   "title": "Thiết kế nội thất biệt thự hiện đại: 7 lưu ý thực tế",
+   "seoTitle": "Thiết kế nội thất biệt thự hiện đại: 7 lưu ý thực tế",
+   "description": "Thiết kế nội thất biệt thự hiện đại với 7 lưu ý về phòng khách, bếp, phòng ngủ, ánh sáng, vật liệu và cách tổ chức không gian sống cùng Viên Thành.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất biệt thự hiện đại",
+   "cover": "img/blog/thiet-ke-noi-that-biet-thu-hien-dai-1.jpg",
+   "date": "2026-11-13",
+   "updated": "2026-11-13",
+   "readMin": 10
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-lien-ke",
+   "title": "Thiết kế nội thất nhà liền kề: 7 lưu ý thực tế giúp tối ưu không gian",
+   "seoTitle": "Thiết kế nội thất nhà liền kề: 7 lưu ý thực tế",
+   "description": "Thiết kế nội thất nhà liền kề với 7 lưu ý từ khảo sát hiện trạng, bố trí công năng, lựa chọn vật liệu đến thi công, giúp hạn chế chi phí phát sinh.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà liền kề",
+   "cover": "img/blog/thiet-ke-noi-that-nha-lien-ke-1.jpg",
+   "date": "2026-11-13",
+   "updated": "2026-11-13",
+   "readMin": 9
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-pho-4-tang",
+   "title": "Thiết kế nội thất nhà phố 4 tầng: 9 lưu ý quan trọng gia chủ cần biết",
+   "seoTitle": "Thiết kế nội thất nhà phố 4 tầng: 9 lưu ý quan trọng",
+   "description": "Thiết kế nội thất nhà phố 4 tầng với 9 lưu ý bố trí công năng, phòng khách, phòng ngủ, cầu thang và ánh sáng giúp tối ưu không gian sống.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà phố 4 tầng",
+   "cover": "img/blog/thiet-ke-noi-that-nha-pho-4-tang-1.jpg",
+   "date": "2026-11-12",
+   "updated": "2026-11-12",
+   "readMin": 9
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-pho-dien-tich-nho",
+   "title": "Thiết kế nội thất nhà phố diện tích nhỏ: 8 cách tối ưu không gian sống",
+   "seoTitle": "Thiết kế nội thất nhà phố diện tích nhỏ: 8 cách tối ưu công năng",
+   "description": "Thiết kế nội thất nhà phố diện tích nhỏ với 8 cách tối ưu công năng: bố trí mở, lưu trữ gọn, màu sắc và ánh sáng. Tham khảo cùng Viên Thành.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà phố diện tích nhỏ",
+   "cover": "img/blog/thiet-ke-noi-that-nha-pho-dien-tich-nho-1.jpg",
+   "date": "2026-11-12",
+   "updated": "2026-11-12",
+   "readMin": 9
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-pho-tan-co-dien",
+   "title": "Thiết kế nội thất nhà phố tân cổ điển: 7 gợi ý thực tế",
+   "seoTitle": "Thiết kế nội thất nhà phố tân cổ điển: 7 gợi ý thực tế",
+   "description": "Thiết kế nội thất nhà phố tân cổ điển với 7 gợi ý bố trí phòng khách, bếp, phòng ngủ, lựa chọn vật liệu và tối ưu công năng, chi phí thi công.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà phố tân cổ điển",
+   "cover": "img/blog/thiet-ke-noi-that-nha-pho-tan-co-dien-1.jpg",
+   "date": "2026-11-11",
+   "updated": "2026-11-11",
+   "readMin": 9
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-pho-hien-dai",
+   "title": "Thiết kế nội thất nhà phố hiện đại: 7 lưu ý quan trọng",
+   "seoTitle": "Thiết kế nội thất nhà phố hiện đại: 7 lưu ý quan trọng",
+   "description": "Thiết kế nội thất nhà phố hiện đại với 7 lưu ý về công năng, phòng khách, phòng bếp, phòng ngủ, ánh sáng và vật liệu. Tham khảo cùng Viên Thành.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà phố hiện đại",
+   "cover": "img/blog/thiet-ke-noi-that-nha-pho-hien-dai-1.jpg",
+   "date": "2026-11-11",
+   "updated": "2026-11-11",
+   "readMin": 9
+  },
+  {
+   "slug": "thiet-ke-noi-that-nha-ong",
+   "title": "Thiết kế nội thất nhà ống: 7 giải pháp bố trí sáng, thoáng và tiện nghi",
+   "seoTitle": "Thiết kế nội thất nhà ống: 7 giải pháp tối ưu",
+   "description": "Thiết kế nội thất nhà ống với 7 giải pháp bố trí phòng khách, bếp, cầu thang, ánh sáng và lưu trữ. Khám phá cách tối ưu không gian cùng Viên Thành.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất nhà ống",
+   "cover": "img/blog/thiet-ke-noi-that-nha-ong-1.jpg",
+   "date": "2026-11-10",
+   "updated": "2026-11-10",
+   "readMin": 12
+  },
+  {
+   "slug": "thiet-ke-noi-that-giai-phap-phu-hop",
+   "title": "Thiết kế nội thất: 9 giải pháp phù hợp nhu cầu của bạn",
+   "seoTitle": "Thiết kế nội thất: 9 giải pháp tiện nghi",
+   "description": "Thiết kế nội thất với 9 giải pháp tối ưu công năng, ánh sáng, vật liệu và ngân sách. Khám phá kinh nghiệm thực tế cùng Viên Thành.",
+   "category": "Nội thất",
+   "keyword": "thiết kế nội thất",
+   "cover": "img/blog/thiet-ke-noi-that-giai-phap-phu-hop-1.jpg",
+   "date": "2026-11-10",
+   "updated": "2026-11-10",
+   "readMin": 13
+  }
+ ]
 }
