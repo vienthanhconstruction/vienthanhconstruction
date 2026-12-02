@@ -262,7 +262,7 @@ function postHtml(p,body){
 '<nav id="nav"><ul><li><a href="../index.html">Trang chủ</a></li><li><a href="../gioi-thieu.html">Giới thiệu</a></li><li><a href="../dich-vu.html">Dịch vụ</a></li><li><a href="../cong-trinh.html">Công trình</a></li><li><a href="../tin-tuc.html" class=on>Tin tức</a></li><li><a href="../lien-he.html">Liên hệ</a></li></ul></nav>\n'+
 '<button class="burger" aria-label="Mở menu" aria-expanded="false">☰</button></header>\n'+
 '<div class="phead" style="padding-bottom:50px"><div class="wrap art"><div class="eyebrow">'+esc(p.category)+'</div><h1 style="font-size:clamp(34px,4.6vw,60px);line-height:1.1;margin-top:14px">'+esc(p.title)+'</h1></div></div>\n'+
-'<section style="padding-top:20px"><article class="art"><div class="meta">Viên Thành · <time datetime="'+p.date+'">'+fmtDate(p.date)+'</time> · '+p.readMin+' phút đọc</div>\n'+
+'<section style="padding-top:20px"><article class="art"><div class="meta">Viên Thành · <time datetime="'+p.date+'">'+fmtDate(p.date)+'</time></div>\n'+
 (p.cover?'<img class="cover" src="../'+esc(p.cover)+'" alt="'+esc(p.title)+'" width="1600" height="1000">\n':'')+
 '<div class="prose" id="post-body">'+body+'</div>\n'+
 '<div class="artcta"><h3>Cần tư vấn thiết kế<br><i style="color:var(--gold)">và thi công?</i></h3><a class="btn g" href="../lien-he.html">Nhận tư vấn</a></div>\n'+
@@ -320,7 +320,7 @@ $('bPub').onclick=function(){
     // nếu đổi slug: xoá file cũ
     if(editing&&editing!==p.slug)files.push({path:'bai-viet/'+editing+'.html',del:true});
     files.push({path:'bai-viet/'+p.slug+'.html',text:postHtml(p,html)});
-    var entry={slug:p.slug,title:p.title,description:p.description,category:p.category,keyword:p.keyword,cover:p.cover,date:p.date,updated:p.updated,readMin:p.readMin};
+    var entry={slug:p.slug,title:p.title,description:p.description,category:p.category,keyword:p.keyword,cover:p.cover,date:p.date,updated:p.updated};
     var list=posts.filter(function(x){return x.slug!==editing&&x.slug!==p.slug});list.push(entry);
     list.sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
     files.push({path:'data/posts.json',text:JSON.stringify({posts:list},null,1)+'\n'});
